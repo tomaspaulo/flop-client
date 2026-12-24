@@ -1,0 +1,16 @@
+[project]
+name = "flop-client"
+version = "0.1.0"
+description = "Two-lane Flop inference client: free broker vs dry-run wallet spend."
+requires-python = ">=3.11"
+dependencies = ["requests>=2.31"]
+
+[project.scripts]
+flop-client = "flop_client.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["flop_client*"]
